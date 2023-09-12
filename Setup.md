@@ -38,7 +38,7 @@ _Download and install text editor by choice_<br>
 **Shared Secret code** <br>
 **Identity Secret code** <br>
 
-edit the config <br>
+edit the config in !authenticator/SETTINGS/config.js <br>
     // Account Credentials AREA <br>
 <br>
     //----------------------------------------------------------------------------------------------- <br>
