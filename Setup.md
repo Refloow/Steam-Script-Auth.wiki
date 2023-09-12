@@ -38,17 +38,20 @@ _Download and install text editor by choice_<br>
 **Shared Secret code** <br>
 **Identity Secret code** <br>
 
-edit the config
-    // Account Credentials AREA
-
-    //-----------------------------------------------------------------------------------------------
-    USERNAME: "", // Name used to login to the account
-    PASSWORD: "", // Steam Account Password
-    SHAREDSECRET: "", // Code that can be found in {Steam64ID}maFile in SDA(Steam desktop Auth) 
-    IDENTITYSECRET: "" // Code that can be found in {Steam64ID}maFile in SDA(Steam desktop Auth) 
-
-Run install.bat (only first time you are setting up)
-than in !authenticator to use it to confirm all trades run
-accept_and_exit.bat (use this one if you know everything will work and u confirm a lot of trades in short amounts of time so the window auto closes)
-or
-accept_and_pause.bat (this one is recommended as it wont close it will report if any issues)
+edit the config <br>
+    // Account Credentials AREA <br>
+<br>
+    //----------------------------------------------------------------------------------------------- <br>
+    USERNAME: "", // Name used to login to the account <br>
+    PASSWORD: "", // Steam Account Password <br>
+    SHAREDSECRET: "", // Code that can be found in {Steam64ID}maFile in SDA(Steam desktop Auth) <br>
+    IDENTITYSECRET: "" // Code that can be found in {Steam64ID}maFile in SDA(Steam desktop Auth) <br>
+<br>
+<br>
+Run install.bat (only first time you are setting up) <br>
+than in !authenticator to use it to confirm all trades run <br>
+<br>
+accept_and_exit.bat (use this one if you know everything will work and u confirm a lot of trades in short amounts of time so the window auto closes) <br>
+or <br>
+accept_and_pause.bat (this one is recommended as it wont close it will report if any issues) <br>
+<br>
