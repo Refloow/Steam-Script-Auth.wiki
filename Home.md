@@ -9,7 +9,7 @@
 <br>
 <br>
 
-**Click [here](https://github.com/Refloow/Steam-Script-Auth/wiki/Installation) to start the setup guide**
+**Click [here](https://github.com/Refloow/Steam-Script-Auth/wiki/Setup) to start the setup guide**
 
 <br>
 
